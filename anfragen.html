@@ -1,19 +1,12 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- UMAMI ANALYTICS -->
-<script defer src="https://cloud.umami.is/script.js" data-website-id="03fe2c2b-a847-4de7-9cab-bf54cd5da43b"></script>
-  
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fahrt anfragen | fahrservice-buchen.com</title>
   <meta name="description" content="Berechnen Sie Ihre geplante Fahrt, sehen Sie die transparenten Tarif-Konditionen und senden Sie Ihre unverbindliche Anfrage.">
-  <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700|dm-mono:400" rel="stylesheet">
-  
-  <!-- UMAMI ANALYTICS -->
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="03fe2c2b-a847-4de7-9cab-bf54cd5da43b"></script>
-
-  <style>
+  <link rel="stylesheet" href="fonts.css">
+<style>
     :root {
       --primary: #2563EB;
       --primary-dark: #1D4ED8;
@@ -198,7 +191,7 @@
     </div>
 
     <div class="form-card">
-      <form action="https://api.web3forms.com/submit" method="POST" data-umami-event="Fahrt_Anfrage_Absendung">
+      <form action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="e36b2315-3269-4245-b23e-9b567b33b059">
         <input type="hidden" name="subject" value="Neue Fahrtenanfrage von fahrservice-buchen.com (Anfrage-Seite)">
         <input type="hidden" name="from_name" value="fahrservice-buchen.com">
@@ -308,7 +301,7 @@
     <p>&copy; 2026 fahrservice-buchen.com — <a href="impressum.html">Impressum</a> | <a href="datenschutz.html">Datenschutz</a> | <a href="vorsicht-phishing.html">Sicherheit & Echtheit</a></p>
   </footer>
 
-  <!-- CALCULATOR SCRIPT & UMAMI TRACKING -->
+  <!-- CALCULATOR SCRIPT -->
   <script>
     const kmRange = document.getElementById('kmRange');
     const kmValue = document.getElementById('kmValue');
@@ -348,13 +341,7 @@
     }
 
     kmRange.addEventListener('input', updateCalculator);
-    
-    // Umami Event: Erfasst die Nutzung des Preisrechners nach dem Loslassen
-    kmRange.addEventListener('change', () => {
-      if (window.umami) {
-        umami.track('Rechner_Interaktion', { km: kmRange.value + ' km' });
-      }
-    });
+
 
     updateCalculator();
   </script>

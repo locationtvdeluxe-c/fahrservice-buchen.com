@@ -23,14 +23,7 @@
   <meta name="twitter:title" content="Fahrservice Worms & Region | Kleinbus, Taxi & Transfer">
   <meta name="twitter:description" content="Zuverlässiger Fahrservice & Taxiservice in Worms, Bürstadt, Bad Dürkheim. Kleinbusse, Event-Shuttles & Flughafentransfers.">
 
-  <!-- FONTS OPTIMIZATION -->
-  <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
-  <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700|dm-mono:400,500,700&display=swap" rel="stylesheet">
-
-  <!-- UMAMI ANALYTICS -->
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="03fe2c2b-a847-4de7-9cab-bf54cd5da43b"></script>
-
-  <!-- SCHEMA.ORG STRUCTURED DATA -->
+<!-- SCHEMA.ORG STRUCTURED DATA -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -57,7 +50,8 @@
   }
   </script>
 
-  <style>
+    <link rel="stylesheet" href="fonts.css">
+<style>
     :root {
       --primary: #2563EB;
       --primary-dark: #1D4ED8;
@@ -272,7 +266,7 @@
       <h2 id="form-heading" class="form-card-title">Unverbindliche Fahrtenanfrage</h2>
       <p class="form-card-subtitle">Egal ob Einzelfahrt, Taxiservice, Kleinbus für Gruppen oder Flughafentransfer – fragen Sie jetzt direkt Ihre Wunschfahrt an.</p>
       
-      <form action="https://api.web3forms.com/submit" method="POST" data-umami-event="Fahrten_Anfrage_Startseite">
+      <form action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="e36b2315-3269-4245-b23e-9b567b33b059">
         <input type="hidden" name="subject" value="Neue Fahrtenanfrage von fahrservice-buchen.com (Startseite)">
         <input type="hidden" name="from_name" value="fahrservice-buchen.com">
