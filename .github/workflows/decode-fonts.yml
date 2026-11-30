@@ -1,0 +1,48 @@
+name: Decode local fonts
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'fonts/woff2-base64.txt'
+      - '.github/workflows/decode-fonts.yml'
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode woff2 files from base64
+        run: |
+          python3 << 'PY'
+          from pathlib import Path
+          import base64
+          src = Path('fonts/woff2-base64.txt')
+          text = src.read_text(encoding='ascii')
+          name = None
+          written = 0
+          for line in text.splitlines():
+              if line.startswith('FILE '):
+                  name = line[5:].strip()
+                  continue
+              if not name or not line.strip():
+                  continue
+              dest = Path('fonts') / name
+              dest.write_bytes(base64.b64decode(line))
+              print('wrote', dest, dest.stat().st_size)
+              written += 1
+              name = None
+          if written == 0:
+              raise SystemExit('no font files decoded')
+          PY
+      - name: Commit decoded woff2 fonts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fonts/*.woff2
+          if git diff --cached --quiet; then
+            echo "No font changes to commit"
+          else
+            git commit -m "Add decoded local woff2 font files"
+            git push
+          fi
