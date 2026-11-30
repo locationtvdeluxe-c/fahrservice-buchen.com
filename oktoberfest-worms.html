@@ -5,12 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Oktoberfest Fahrservice Worms, Mannheim & Bürstadt | fahrservice-buchen.com</title>
   <meta name="description" content="Die Krüge hoch! Buchen Sie Ihre Fahrt. Sicher und zuverlässig vom Fest nach Hause in Worms, Mannheim und Bürstadt. Jetzt Richtpreis berechnen & Gruppenfahrt buchen.">
-  <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700|dm-mono:400" rel="stylesheet">
-  
-  <!-- UMAMI ANALYTICS -->
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="03fe2c2b-a847-4de7-9cab-bf54cd5da43b"></script>
-
-  <style>
+  <link rel="stylesheet" href="fonts.css">
+<style>
     :root {
       --primary: #2563EB;
       --primary-dark: #1D4ED8;
@@ -244,7 +240,7 @@
     </div>
 
     <div class="form-card">
-      <form action="https://formspree.io/f/mzepjpny" method="POST" data-umami-event="Fahrten_Anfrage_Oktoberfest">
+      <form action="https://formspree.io/f/mzepjpny" method="POST">
         
         <!-- Standortspezifischer Hinweis für Formspree -->
         <input type="hidden" name="Standort_Quellseite" value="Oktoberfest Special (Worms/Mannheim/Bürstadt)">
@@ -354,7 +350,7 @@
     <p>&copy; 2026 fahrservice-buchen.com — <a href="impressum.html">Impressum</a> | <a href="datenschutz.html">Datenschutz</a> | <a href="vorsicht-phishing.html">Sicherheit &amp; Echtheit</a></p>
   </footer>
 
-  <!-- CALCULATOR SCRIPT & UMAMI TRACKING -->
+  <!-- CALCULATOR SCRIPT -->
   <script>
     const kmRange = document.getElementById('kmRange');
     const kmValue = document.getElementById('kmValue');
@@ -392,13 +388,7 @@
     }
 
     kmRange.addEventListener('input', updateCalculator);
-    
-    // Umami Event: Spezifisch für Oktoberfest
-    kmRange.addEventListener('change', () => {
-      if (window.umami) {
-        umami.track('Rechner_Interaktion_Oktoberfest', { km: kmRange.value + ' km' });
-      }
-    });
+
 
     updateCalculator();
   </script>
