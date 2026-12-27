@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://fahrservice-buchen.com/sitemap.xml

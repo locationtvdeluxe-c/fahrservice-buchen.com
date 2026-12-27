@@ -1,10 +1,12 @@
-html_code = """<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sicherheit & Phishing-Schutz | Offizieller Fahrservice Worms & Region</title>
-  <meta name="description" content="Offizieller Hinweis zum Schutz vor Fälschungen & Phishing. fahrservice-buchen.com ist Ihr verifizierter, direkter Fahrservice für Worms, Bürstadt und die Region.">
+  <title>Sicherheit &amp; Phishing-Schutz | Fahrservice Worms &amp; Region</title>
+  <link rel="canonical" href="https://fahrservice-buchen.com/vorsicht-phishing">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Offizieller Hinweis zum Schutz vor Fälschungen &amp; Phishing. fahrservice-buchen.com ist Ihr verifizierter, direkter Fahrservice für Worms, Bürstadt und die Region.">
 <!-- STRUCTURED DATA FOR GOOGLE VERIFICATION & BRAND PROTECTION -->
   <script type="application/ld+json">
   {
@@ -13,7 +15,6 @@ html_code = """<!DOCTYPE html>
     "@id": "https://fahrservice-buchen.com/#service",
     "name": "Fahrservice Buchen - Offizieller Fahr- & Transferdienst",
     "url": "https://fahrservice-buchen.com",
-    "logo": "https://fahrservice-buchen.com/assets/logo.png",
     "areaServed": [
       {
         "@type": "City",
@@ -166,13 +167,45 @@ html_code = """<!DOCTYPE html>
       .info-card { padding: 20px; }
     }
   </style>
+  <meta property="og:title" content="Sicherheit &amp; Phishing-Schutz | Fahrservice Worms &amp; Region">
+  <meta property="og:description" content="Offizieller Hinweis zum Schutz vor Fälschungen &amp; Phishing. fahrservice-buchen.com ist Ihr verifizierter, direkter Fahrservice für Worms, Bürstadt und die Region.">
+  <meta property="og:url" content="https://fahrservice-buchen.com/vorsicht-phishing">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="fahrservice-buchen.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sicherheit &amp; Phishing-Schutz | Fahrservice Worms &amp; Region">
+  <meta name="twitter:description" content="Offizieller Hinweis zum Schutz vor Fälschungen &amp; Phishing. fahrservice-buchen.com ist Ihr verifizierter, direkter Fahrservice für Worms, Bürstadt und die Region.">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://fahrservice-buchen.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Sicherheit & Phishing-Schutz",
+        "item": "https://fahrservice-buchen.com/vorsicht-phishing"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
   <nav class="nav">
     <div class="nav-inner">
-      <div class="nav-logo"><a href="index.html" style="color:inherit; text-decoration:none;">fahrservice<span>-buchen</span>.com</a></div>
-      <a href="index.html">← Zurück zur Startseite</a>
+      <div class="nav-logo"><a href="/" style="color:inherit; text-decoration:none;">fahrservice<span>-buchen</span>.com</a></div>
+      <a href="/">← Zurück zur Startseite</a>
     </div>
   </nav>
 
@@ -214,14 +247,8 @@ html_code = """<!DOCTYPE html>
   </main>
 
   <footer class="footer">
-    <p>© 2026 fahrservice-buchen.com — <a href="impressum.html">Impressum</a> | <a href="datenschutz.html">Datenschutz</a></p>
+    <p>© 2026 fahrservice-buchen.com — <a href="/impressum">Impressum</a> | <a href="/datenschutz">Datenschutz</a></p>
   </footer>
 
 </body>
 </html>
-"""
-
-with open("vorsicht-phishing.html", "w", encoding="utf-8") as f:
-    f.write(html_code)
-
-print("FILE_CREATED: vorsicht-phishing.html")

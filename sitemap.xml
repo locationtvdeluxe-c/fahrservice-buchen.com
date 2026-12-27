@@ -2,98 +2,92 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://fahrservice-buchen.com/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://fahrservice-buchen.com/krankenfahrten-worms.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://fahrservice-buchen.com/worms</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://fahrservice-buchen.com/anfragen.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://fahrservice-buchen.com/worms2</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://fahrservice-buchen.com/worms.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://fahrservice-buchen.com/bad-duerkheim</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://fahrservice-buchen.com/krankenfahrten-worms</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://fahrservice-buchen.com/anfragen</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://fahrservice-buchen.com/bad-duerkheim.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://fahrservice-buchen.com/friedhofsmobil</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fahrservice-buchen.com/einkaufshilfe</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fahrservice-buchen.com/bringdienst</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fahrservice-buchen.com/sightseeingtour-worms</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://fahrservice-buchen.com/oktoberfest-worms.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://fahrservice-buchen.com/friedhofsmobil.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://fahrservice-buchen.com/einkaufshilfe.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://fahrservice-buchen.com/bringdienst.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://fahrservice-buchen.com/mobile-kaffeebar</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://fahrservice-buchen.com/sightseeingtour-worms.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://fahrservice-buchen.com/weihnachtsmann-mobil</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://fahrservice-buchen.com/mobile-kaffeebar.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://fahrservice-buchen.com/oktoberfest-worms</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fahrservice-buchen.com/partner</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://fahrservice-buchen.com/weihnachtsmann-mobil.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://fahrservice-buchen.com/taxifahrer</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://fahrservice-buchen.com/partner.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://fahrservice-buchen.com/impressum.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>yearly</changefreq>
+    <loc>https://fahrservice-buchen.com/vorsicht-phishing</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://fahrservice-buchen.com/datenschutz.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>yearly</changefreq>
+    <loc>https://fahrservice-buchen.com/impressum</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://fahrservice-buchen.com/vorsicht-phishing.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
+    <loc>https://fahrservice-buchen.com/datenschutz</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.3</priority>
   </url>
 </urlset>
